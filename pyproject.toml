@@ -1,0 +1,30 @@
+[project]
+name = "carebridge-healthcare-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aakanksha mourya", email = "aakankshamourya2734@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "authlib>=1.9.11",
+    "fastapi>=0.165.2",
+    "psycopg2-binary>=2.9.13",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic>=2.14.4",
+    "pyjwt>=2.15.1",
+    "pypdf>=7.3.0",
+    "python-multipart>=0.0.34",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.10",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+carebridge-healthcare-project = "carebridge_healthcare_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
